@@ -23,7 +23,7 @@ QUERY = ("query($login:String!){user(login:$login){"
          "contributionsCollection{totalCommitContributions totalPullRequestContributions contributionCalendar{"
          "totalContributions weeks{contributionDays{date contributionCount contributionLevel weekday}}}}}}")
 LV = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
-COLORS = ['#E6DCC4', '#C9E09A', '#98B850', '#60B080', '#2E6B4A']  # nivel 0..4
+COLORS = ['#2B3F27', '#4E7A3A', '#79A84A', '#A8D070', '#DDF5A8']  # nivel 0..4
 PITCH, BLK = 15, 13
 SWEEP = 21  # segundos por varredura
 
@@ -96,7 +96,7 @@ def render(total, weeks, extra, user='d-olivr'):
     s += T(18, 63, "desfragmentando contribuições de %s... (1 bloco = 1 dia)" % user, 12)
     gw = cols * PITCH - (PITCH - BLK)
     sx, sy, sw, sh = 14, 70, 852, 123
-    s += sunk(sx, sy, sw, sh, P['paper'])
+    s += sunk(sx, sy, sw, sh, '#1B2B17')
     gx, gy = sx + (sw - gw) // 2, sy + 10
     paths = {k: [] for k in range(5)}
     glow = []
@@ -118,7 +118,7 @@ def render(total, weeks, extra, user='d-olivr'):
     # cabeca de leitura
     s += ('<g class="hd"><rect x="%d" y="%d" width="%d" height="%d" fill="%s" fill-opacity=".28"/>'
           '<rect x="%d" y="%d" width="%d" height="3" fill="%s"/><rect x="%d" y="%d" width="%d" height="3" fill="%s"/></g>') % (
-        gx - 1, sy + 3, BLK + 2, sh - 6, P['d2'], gx - 1, sy + 3, BLK + 2, P['d2'], gx - 1, sy + sh - 6, BLK + 2, P['d2'])
+        gx - 1, sy + 3, BLK + 2, sh - 6, P['lime'], gx - 1, sy + 3, BLK + 2, P['lime'], gx - 1, sy + sh - 6, BLK + 2, P['lime'])
     # legenda
     ly = 201
     s += T(18, ly + 11, "legenda:", 11, P['sh'])
@@ -139,7 +139,7 @@ def render(total, weeks, extra, user='d-olivr'):
     for i, t in enumerate(items2):
         px = 14 + i * (pw + 4)
         s += panel(px, 248, pw, 20) + T(px + 8, 262, t, 11.5)
-    css = (kf('gl', [("0%", "opacity:.9"), ("26%,100%", "opacity:0")]) + '.gl{animation:gl %ds linear infinite}' % SWEEP +
+    css = (kf('gl', [("0%", "opacity:.45"), ("26%,100%", "opacity:0")]) + '.gl{animation:gl %ds linear infinite}' % SWEEP +
            kf('sw', [("0%", "transform:translateX(0)"), ("100%", "transform:translateX(%dpx)" % (cols * PITCH))]) +
            '.hd{animation:sw %ds steps(%d) infinite}' % (SWEEP, cols))
     return doc(W, H, s, css, "Mapa de calor: contribuições de %s no último ano" % user,

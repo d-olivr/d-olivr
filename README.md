@@ -10,8 +10,6 @@
 
 <img src="assets/arsenal.svg" alt="janela tech stack com ícones pixelados das tecnologias: linguagens, data e analytics, machine learning, engenharia e cloud" width="100%">
 
-<img src="assets/tecnologias.svg" alt="área de trabalho com ícones: python, go, c, java, html, css, javascript, pandas, numpy, power bi, scikit-learn, pytorch, langchain, keras, docker, git, sql, mysql, databricks" width="100%">
-
 <img src="assets/jornada.svg" alt="marcos importantes, com uma mesinha cozy ao lado: graduação, iniciação científica, estágio em dados (atual) e formatura" width="100%">
 
 <img src="assets/certificacoes.svg" alt="certificações: oracle one tech foundation g9 data science (concluída) e aws cloud practitioner (em preparação)" width="100%">
