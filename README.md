@@ -16,25 +16,16 @@
 
 
 <p align="center">
-  <a href="https://github.com/d-olivr/[REPO-TUTOR-INTELIGENTE]">
-    <img src="assets/projeto-1.svg" width="49%" />
-  </a><a href="https://github.com/d-olivr/[REPO-TELECOM-X]">
-    <img src="assets/projeto-2.svg" width="49%" />
-  </a>
-  <br />
-  <a href="https://github.com/d-olivr/[REPO-STEAM-ANALISIS]">
-    <img src="assets/projeto-3.svg" width="49%" />
-  </a><a href="https://github.com/d-olivr/[REPO-ALURASTORE]">
-    <img src="assets/projeto-4.svg" width="49%" />
-  </a>
+<a href="https://github.com/d-olivr/ai-educational-assistant"><img src="assets/projeto-1.svg" width="49%" alt="janela do projeto tutor inteligente (iniciação científica): python, scikit-learn, pandas e google colab"></a><a href="https://github.com/d-olivr/oracle-one/tree/main/telecom-x-2"><img src="assets/projeto-2.svg" width="49%" alt="projeto 2"></a><br>
+<a href="https://github.com/d-olivr/compbot-ufrrj"><img src="assets/projeto-3.svg" width="49%" alt="janela do projeto compbot ufrrj: chatbot do telegram para alunos de ciência da computação da ufrrj, com python, pytelegrambotapi, pymupdf, scikit-learn e pandas"></a><a href="https://github.com/d-olivr/oracle-one/tree/main/alura-store"><img src="assets/projeto-4.svg" width="49%" alt="projeto 4"></a>
 </p>
 
 <img src="assets/heatmap.svg" alt="mapa de calor de contribuições do github no último ano, com total, sequências, dia mais ativo, commits, pull requests, repositórios e estrelas" width="100%">
 
 <img src="assets/linguagens.svg" alt="janela linguagens mais usadas: porcentagem de cada linguagem nos repositórios do github, em barra de blocos e lista" width="100%">
 
-<a href="https://www.linkedin.com/in/d-olivr"><img src="assets/contato-1.svg" alt="botão com ícone do linkedin: /in/d-olivr" width="33%"></a><a href="mailto:[SEU-EMAIL]"><img src="assets/contato-2.svg" alt="botão com ícone de carta: e-mail" width="33%"></a><a href="[URL-DO-PORTFOLIO]"><img src="assets/contato-3.svg" alt="botão portfólio" width="33%"></a>
+<a href="https://www.linkedin.com/in/d-olivr"><img src="assets/contato-1.svg" alt="botão com ícone do linkedin: /in/d-olivr" width="33%"></a><a href="mailto:dolivr.br@gmail.com"><img src="assets/contato-2.svg" alt="botão com ícone de carta: e-mail" width="33%"></a><a href="[URL-DO-PORTFOLIO]"><img src="assets/contato-3.svg" alt="botão portfólio" width="33%"></a>
 
-<img src="assets/rodape.svg" alt="barra de tarefas: agora é seguro desligar o computador" width="100%">
+<img src="assets/rodape.svg" alt="obrigado pela visita :-) arte das plantas por: coffee beans dev / tailside" width="100%">
 
 </div>
