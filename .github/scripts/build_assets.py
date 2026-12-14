@@ -43,8 +43,9 @@ def btn(x, y, w, h, inner, pressed=False):
 
 # ---------------------------------------------------------------- typing
 def typing():
-    lines = ["oi! eu sou a d-olivr :)", "estudante de ciência da computação na ufrrj",
-             "gosto de dados, ml e de entender como tudo funciona"]
+    lines = ["estudo ciência da computação na ufrrj", "gosto de entender como as coisas realmente funcionam",
+             "amo unir criatividade e tecnologia :-)"]
+    BG = '#1B2B17'  # mesma cor de fundo de tecnologias.svg
     k = len(lines)
     TT, X, PW = 7 * k, 160, 11
     u = (100.0 / k) / 25
@@ -52,16 +53,17 @@ def typing():
     def pc(v):
         return '%.2f%%' % (v * u)
     s, _ = window(10, 8, 860, 84, "PROMPT DE COMANDO", tb='B')
-    s += sunk(14, 29, 852, 59, '#0A0F08')
+    s += sunk(14, 29, 852, 59, BG)
+    s += '<clipPath id="cc"><rect x="16" y="31" width="848" height="55"/></clipPath>'
     s += '<text class="m" x="28" y="64" font-size="18" fill="%s" textLength="121" lengthAdjust="spacing">C:\\d-olivr&gt;</text>' % P['mint']
     css = BLINK + kf('vis', [("0%," + pc(24), "opacity:1"), (pc(24.1) + ",100%", "opacity:0")]) + '.v{animation:vis %ds linear infinite}' % TT
     for i, l in enumerate(lines):
         nn = len(l) * PW
         d = dly(i, TT / k, TT)
-        s += '<g class="v" opacity="%d" style="%s">' % (1 if i == 0 else 0, d)
+        s += '<g class="v" clip-path="url(#cc)" opacity="%d" style="%s">' % (1 if i == 0 else 0, d)
         s += ('<text class="m" x="%d" y="64" font-size="18" fill="%s" textLength="%d" lengthAdjust="spacing" '
               'xml:space="preserve">%s</text>') % (X, P['lime'], nn, escape(l))
-        s += '<g class="c%d" style="%s">' % (i, d) + R(X, 42, nn + 16, 26, '#0A0F08', ' class="cv"') + \
+        s += '<g class="c%d" style="%s">' % (i, d) + R(X, 42, nn + 16, 26, BG, ' class="cv"') + \
              R(X, 45, 10, 19, P['lime'], ' class="cu bk"') + '</g></g>'
         css += kf('c%d' % i, [("0%," + pc(2), "transform:translateX(0)"), (pc(10) + "," + pc(19), "transform:translateX(%dpx)" % nn),
                               (pc(23) + ",100%", "transform:translateX(0)")])

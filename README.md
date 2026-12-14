@@ -33,6 +33,8 @@
 
 <img src="assets/heatmap.svg" alt="mapa de calor de contribuições do github no último ano, com total, sequências, dia mais ativo, commits, pull requests, repositórios e estrelas" width="100%">
 
+<img src="assets/linguagens.svg" alt="janela linguagens mais usadas: porcentagem de cada linguagem nos repositórios do github, em barra de blocos e lista" width="100%">
+
 <a href="https://www.linkedin.com/in/d-olivr"><img src="assets/contato-1.svg" alt="botão com ícone do linkedin: /in/d-olivr" width="33%"></a><a href="mailto:[SEU-EMAIL]"><img src="assets/contato-2.svg" alt="botão com ícone de carta: e-mail" width="33%"></a><a href="[URL-DO-PORTFOLIO]"><img src="assets/contato-3.svg" alt="botão portfólio" width="33%"></a>
 
 <img src="assets/rodape.svg" alt="barra de tarefas: agora é seguro desligar o computador" width="100%">
