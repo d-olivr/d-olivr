@@ -8,6 +8,7 @@ on:
     paths:
       - ".github/scripts/gen_heatmap.py"
       - ".github/scripts/pixelkit.py"
+      - ".github/scripts/build_en.py"
       - ".github/workflows/heatmap.yml"
 
 permissions:
@@ -30,14 +31,16 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
         run: python .github/scripts/gen_heatmap.py --out assets/heatmap.svg
+      - name: traduzir para ingles
+        run: python .github/scripts/build_en.py heatmap
       - name: commitar so se mudou
         run: |
-          if [ -z "$(git status --porcelain assets/heatmap.svg)" ]; then
+          if [ -z "$(git status --porcelain assets/heatmap.svg assets/en/heatmap.svg)" ]; then
             echo "heatmap sem mudancas"; exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/heatmap.svg
-          git commit -m "chore: atualiza heatmap"
+          git add assets/heatmap.svg assets/en/heatmap.svg
+          git commit -m "chore: atualizar heatmap"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"

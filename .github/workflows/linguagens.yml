@@ -8,6 +8,7 @@ on:
     paths:
       - ".github/scripts/gen_langs.py"
       - ".github/scripts/pixelkit.py"
+      - ".github/scripts/build_en.py"
       - ".github/workflows/linguagens.yml"
 
 permissions:
@@ -30,14 +31,16 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
         run: python .github/scripts/gen_langs.py --out assets/linguagens.svg
+      - name: traduzir para ingles
+        run: python .github/scripts/build_en.py linguagens
       - name: commitar so se mudou
         run: |
-          if [ -z "$(git status --porcelain assets/linguagens.svg)" ]; then
+          if [ -z "$(git status --porcelain assets/linguagens.svg assets/en/linguagens.svg)" ]; then
             echo "linguagens sem mudancas"; exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/linguagens.svg
+          git add assets/linguagens.svg assets/en/linguagens.svg
           git commit -m "chore: atualizar linguagens"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
